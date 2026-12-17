@@ -54,7 +54,7 @@ CTEs (WITH), window functions (RANK, LAG), subqueries.
 - Promote UPI and GPay offers, since they drive most of the revenue.
 - Bundle low-priced items such as Filter Coffee with high-priced mains to raise order value.
 - Investigate the months with sharp drops (Aug 2023, Jan 2024) for operational causes.
-- 
+  
 ## How to run
 1. Run `01_create_tables.sql`
 2. Import `data/zomato_dataset.xlsx` sheet by sheet (order: categories, restaurants,
